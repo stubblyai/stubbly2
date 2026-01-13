@@ -1,0 +1,6 @@
+import AdminLayout from "@/components/admin/AdminLayout";
+
+export default function AdminHelpPage() {
+  return <AdminLayout />;
+}
+
